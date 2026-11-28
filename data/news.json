@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-28T14:56:53.409Z",
+  "actualizado": "2026-11-28T22:39:51.828Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La fiabilidad alemana se resquebraja por el goteo de escándalos de sus ‘campeones empresariales’",
+      "enlace": "https://www.eldiario.es/economia/fiabilidad-alemana-resquebraja-goteo-escandalos-campeones-empresariales_129_13698312.html",
+      "fecha": "Sat, 28 Nov 2026 20:31:33 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "¿Un Decathlon dentro de un Ikea? La multinacional sueca abre espacios de otras marcas para recuperar clientes",
+      "enlace": "https://www.eldiario.es/economia/decathlon-ikea-multinacional-sueca-abre-espacios-marcas-recuperar-clientes_1_13693242.html",
+      "fecha": "Sat, 28 Nov 2026 20:31:33 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Vox pone al alcance de la motosierra 200.000 millones en recortes del Estado del Bienestar y rebajas fiscales a los ricos",
@@ -48,18 +60,6 @@
       "titular": "Vox concreta su tijeretazo al gasto público: 112.000 millones, el doble del gasto anual en Educación",
       "enlace": "https://www.eldiario.es/economia/vox-concreta-tijeretazo-gasto-publico-112-000-millones-doble-gasto-anual-educacion_1_13696579.html",
       "fecha": "Thu, 26 Nov 2026 16:34:16 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Hernández de Cos, el nuevo presidente del BCE: las ideas económicas del hombre que influirá en tu hipoteca",
-      "enlace": "https://www.eldiario.es/economia/hernandez-cos-nuevo-presidente-bce-paloma-tipos-ortodoxo_129_13673552.html",
-      "fecha": "Thu, 26 Nov 2026 14:29:35 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El español Pablo Hernández de Cos, elegido presidente del BCE",
-      "enlace": "https://www.eldiario.es/economia/lideres-europeos-eligen-espanol-pablo-hernandez-cos-presidente-bce_1_13694914.html",
-      "fecha": "Thu, 26 Nov 2026 13:23:22 +0000"
     }
   ]
 }
