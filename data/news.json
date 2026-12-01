@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-30T18:08:40.888Z",
+  "actualizado": "2026-12-01T09:13:01.012Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Las nuevas bajas por patologías asociadas a menopausia y violencia género entran en vigor este martes",
+      "enlace": "https://www.eldiario.es/economia/nuevas-bajas-patologias-asociadas-menopausia-violencia-genero-entran-vigor-martes_1_13707050.html",
+      "fecha": "Tue, 01 Dec 2026 08:48:58 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La economía que llega con PP y Vox: rebajas fiscales a ricos, recortes de las bajas médicas y prórroga de las nucleares",
+      "enlace": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html",
+      "fecha": "Mon, 30 Nov 2026 21:20:20 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Cómo afectaría la derogación del decreto de vivienda por PP y Vox: sin prórrogas de alquiler ni escudo antidesahucios",
@@ -48,18 +60,6 @@
       "titular": "El decreto de los permisos, mejor tarde que nunca",
       "enlace": "https://www.eldiario.es/economia/decreto-permisos-mejor-tarde_129_13698627.html",
       "fecha": "Mon, 30 Nov 2026 05:01:37 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La fiabilidad alemana se resquebraja por el goteo de escándalos de sus ‘campeones empresariales’",
-      "enlace": "https://www.eldiario.es/economia/fiabilidad-alemana-resquebraja-goteo-escandalos-campeones-empresariales_129_13698312.html",
-      "fecha": "Sat, 28 Nov 2026 20:31:33 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "¿Un Decathlon dentro de un Ikea? La multinacional sueca abre espacios de otras marcas para recuperar clientes",
-      "enlace": "https://www.eldiario.es/economia/decathlon-ikea-multinacional-sueca-abre-espacios-marcas-recuperar-clientes_1_13693242.html",
-      "fecha": "Sat, 28 Nov 2026 20:31:33 +0000"
     }
   ]
 }
