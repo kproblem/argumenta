@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-03T18:36:05.630Z",
+  "actualizado": "2026-12-04T10:04:54.417Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La vivienda sube un 12% respecto al año pasado y un 33% acumulado desde 2024",
+      "enlace": "https://www.eldiario.es/economia/vivienda-sube-12-respecto-ano-pasado-33-acumulado-2024_1_13716264.html",
+      "fecha": "Fri, 04 Dec 2026 09:40:28 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La web que te explica cómo te afecta la prórroga del decreto de vivienda, en vilo por PP y Vox",
+      "enlace": "https://www.eldiario.es/economia/web-explica-afecta-prorroga-decreto-vivienda-vilo-pp-vox_1_13697275.html",
+      "fecha": "Thu, 03 Dec 2026 20:58:11 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Transportes da por concluidas las obras en la línea Madrid-Sevilla tras el accidente de Urda, pero sin fecha de reapertura",
@@ -48,18 +60,6 @@
       "titular": "¿Ha retrocedido España en renta per cápita?",
       "enlace": "https://www.eldiario.es/economia/retrocedido-espana-renta-per-capita_129_13710931.html",
       "fecha": "Wed, 02 Dec 2026 21:47:16 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Las cotizadas españolas están a la cola entre los países desarrollados en el peso de los consejeros independientes",
-      "enlace": "https://www.eldiario.es/economia/cotizadas-espanolas-cola-paises-desarrollados-peso-consejeros-independientes_1_13710416.html",
-      "fecha": "Wed, 02 Dec 2026 21:47:15 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Grifols cae un 9% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
-      "enlace": "https://www.eldiario.es/economia/grifols-cae-9-anunciar-salida-consejero-delegado-jose-ignacio-abia_1_13712266.html",
-      "fecha": "Wed, 02 Dec 2026 17:39:03 +0000"
     }
   ]
 }
