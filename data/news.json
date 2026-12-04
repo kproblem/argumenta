@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-04T10:04:54.417Z",
+  "actualizado": "2026-12-04T23:37:55.002Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La derecha prepara la venta de paquetes del Estado en el Ibex con 50 de sus consejeros y directivos en el punto de mira",
+      "enlace": "https://www.eldiario.es/economia/derecha-prepara-venta-paquetes-ibex-50-consejeros-directivos-punto-mira_1_13711912.html",
+      "fecha": "Fri, 04 Dec 2026 21:14:51 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Foro Económico de Davos elige a Christine Lagarde como su nueva presidenta",
+      "enlace": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
+      "fecha": "Fri, 04 Dec 2026 18:22:54 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El empleo se estanca en EEUU y se pierden 6.000 puestos de trabajo en noviembre",
+      "enlace": "https://www.eldiario.es/economia/empleo-estanca-eeuu-pierden-6-000-puestos-trabajo-noviembre_1_13717476.html",
+      "fecha": "Fri, 04 Dec 2026 13:59:40 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La crisis de vivienda mata y las personas migrantes, sorpresa, no son los culpables sino las víctimas",
+      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/crisis-vivienda-mata-personas-migrantes-sorpresa-no-son-culpables-victimas_132_13716588.html",
+      "fecha": "Fri, 04 Dec 2026 11:17:14 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La vivienda sube un 12% respecto al año pasado y un 33% acumulado desde 2024",
@@ -36,30 +60,6 @@
       "titular": "El número de milmillonarios registra el mayor aumento en cinco años y ya son 3.302 en el mundo",
       "enlace": "https://www.eldiario.es/economia/numero-milmillonarios-registra-mayor-aumento-cinco-anos-son-3-302-mundo_1_13713879.html",
       "fecha": "Thu, 03 Dec 2026 12:07:12 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Banco de España alerta de una subida generalizada del precio de la vivienda pero descarta una burbuja inmobiliaria",
-      "enlace": "https://www.eldiario.es/economia/banco-espana-alerta-subida-generalizada-precio-vivienda-descarta-burbuja-inmobiliaria_1_13713888.html",
-      "fecha": "Thu, 03 Dec 2026 12:00:20 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "BBVA Research prevé que el déficit de vivienda siga creciendo hasta 2028, con solo 150.000 nuevas casas al año",
-      "enlace": "https://www.eldiario.es/economia/bbva-research-preve-deficit-vivienda-siga-creciendo-2028-150-000-nuevas-casas-ano_1_13713768.html",
-      "fecha": "Thu, 03 Dec 2026 11:55:47 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Garamendi responde a Vox que los inmigrantes \"son necesarios\" y pide evitar \"populismos\"",
-      "enlace": "https://www.eldiario.es/economia/garamendi-responde-vox-inmigrantes-son-necesarios-pide-evitar-populismos_1_13713076.html",
-      "fecha": "Thu, 03 Dec 2026 09:00:58 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "¿Ha retrocedido España en renta per cápita?",
-      "enlace": "https://www.eldiario.es/economia/retrocedido-espana-renta-per-capita_129_13710931.html",
-      "fecha": "Wed, 02 Dec 2026 21:47:16 +0000"
     }
   ]
 }
