@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-05T15:05:18.823Z",
+  "actualizado": "2026-12-05T22:54:20.461Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "El Banco de España analiza un posible crash de la IA similar al de las puntocom",
+      "enlace": "https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html",
+      "fecha": "Sat, 05 Dec 2026 20:51:49 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La derecha prepara la venta de paquetes del Estado en el Ibex con 50 de sus consejeros y directivos en el punto de mira",
@@ -54,12 +60,6 @@
       "titular": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
       "enlace": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
       "fecha": "Thu, 03 Dec 2026 15:23:57 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El número de milmillonarios registra el mayor aumento en cinco años y ya son 3.302 en el mundo",
-      "enlace": "https://www.eldiario.es/economia/numero-milmillonarios-registra-mayor-aumento-cinco-anos-son-3-302-mundo_1_13713879.html",
-      "fecha": "Thu, 03 Dec 2026 12:07:12 +0000"
     }
   ]
 }
