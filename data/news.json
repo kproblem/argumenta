@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-06T15:05:33.801Z",
+  "actualizado": "2026-12-06T23:03:04.165Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Renunciar a los últimos cuatro reales decretos-ley, otra lección democrática",
+      "enlace": "https://www.eldiario.es/economia/renunciar-ultimos-cuatro-reales-decretos-ley-leccion-democratica_129_13717196.html",
+      "fecha": "Sun, 06 Dec 2026 21:35:33 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Desprotección de inquilinos, desahuciados y migrantes: la derecha amenaza el artículo 47 de la Constitución",
+      "enlace": "https://www.eldiario.es/economia/desproteccion-inquilinos-desahuciados-migrantes-derecha-amenaza-articulo-47-constitucion_1_13716768.html",
+      "fecha": "Sun, 06 Dec 2026 21:35:28 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "El Banco de España analiza un posible crash de la IA similar al de las puntocom",
@@ -48,18 +60,6 @@
       "titular": "Transportes da por concluidas las obras en la línea Madrid-Sevilla tras el accidente de Urda, pero sin fecha de reapertura",
       "enlace": "https://www.eldiario.es/economia/transportes-da-concluidas-obras-linea-madrid-sevilla-accidente-urda-fecha-reapertura_1_13715130.html",
       "fecha": "Thu, 03 Dec 2026 17:02:54 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Aena aplaza la presentación de su Plan Estratégico 2027-2031 tras las elecciones generales",
-      "enlace": "https://www.eldiario.es/economia/aena-aplaza-presentacion-plan-estrategico-2027-2031-elecciones-generales_1_13714877.html",
-      "fecha": "Thu, 03 Dec 2026 15:51:05 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Jensen Huang reconoce ante el Senado de EEUU que \"equipos informáticos con chips\" de Nvidia entran \"de contrabando en China\"",
-      "enlace": "https://www.eldiario.es/economia/jensen-huang-asegura-senado-eeuu-nvidia-no-facilitado-chips-china-no-sabia-alice-huang-fuera-espia_1_13714719.html",
-      "fecha": "Thu, 03 Dec 2026 15:23:57 +0000"
     }
   ]
 }
