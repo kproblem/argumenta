@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-06T23:03:04.165Z",
+  "actualizado": "2026-12-07T18:15:26.352Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
+      "enlace": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
+      "fecha": "Mon, 07 Dec 2026 14:25:02 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Renunciar a los últimos cuatro reales decretos-ley, otra lección democrática",
@@ -54,12 +60,6 @@
       "titular": "La web que te explica cómo te afecta la prórroga del decreto de vivienda, en vilo por PP y Vox",
       "enlace": "https://www.eldiario.es/economia/web-explica-afecta-prorroga-decreto-vivienda-vilo-pp-vox_1_13697275.html",
       "fecha": "Thu, 03 Dec 2026 20:58:11 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Transportes da por concluidas las obras en la línea Madrid-Sevilla tras el accidente de Urda, pero sin fecha de reapertura",
-      "enlace": "https://www.eldiario.es/economia/transportes-da-concluidas-obras-linea-madrid-sevilla-accidente-urda-fecha-reapertura_1_13715130.html",
-      "fecha": "Thu, 03 Dec 2026 17:02:54 +0000"
     }
   ]
 }
