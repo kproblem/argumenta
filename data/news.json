@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-08T06:38:09.168Z",
+  "actualizado": "2026-12-08T21:05:26.153Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "EEUU y China se retan en una justa sin cuartel por controlar los eslabones competitivos de la IA",
+      "enlace": "https://www.eldiario.es/economia/eeuu-china-retan-justa-cuartel-controlar-eslabones-competitivos-ia_129_13716722.html",
+      "fecha": "Tue, 08 Dec 2026 20:53:36 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Las pensiones quedan en manos de una derecha más extrema que ataca dos pilares clave: los ingresos y la inmigración",
@@ -54,12 +60,6 @@
       "titular": "El empleo se estanca en EEUU y se pierden 6.000 puestos de trabajo en noviembre",
       "enlace": "https://www.eldiario.es/economia/empleo-estanca-eeuu-pierden-6-000-puestos-trabajo-noviembre_1_13717476.html",
       "fecha": "Fri, 04 Dec 2026 13:59:40 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La crisis de vivienda mata y las personas migrantes, sorpresa, no son los culpables sino las víctimas",
-      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/crisis-vivienda-mata-personas-migrantes-sorpresa-no-son-culpables-victimas_132_13716588.html",
-      "fecha": "Fri, 04 Dec 2026 11:17:14 +0000"
     }
   ]
 }
