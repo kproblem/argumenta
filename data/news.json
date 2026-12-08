@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-07T18:15:26.352Z",
+  "actualizado": "2026-12-08T06:38:09.168Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Las pensiones quedan en manos de una derecha más extrema que ataca dos pilares clave: los ingresos y la inmigración",
+      "enlace": "https://www.eldiario.es/economia/pensiones-quedan-manos-derecha-extrema-ataca-pilares-clave-ingresos-inmigracion_1_13716198.html",
+      "fecha": "Mon, 07 Dec 2026 21:10:02 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Rebajas de impuestos y tijera al gasto social: la motosierra de PP y Vox que amenaza el Estado de Bienestar",
+      "enlace": "https://www.eldiario.es/economia/rebajas-impuestos-tijera-gasto-social-motosierra-pp-vox-amenaza-bienestar_1_13716163.html",
+      "fecha": "Mon, 07 Dec 2026 21:10:02 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
@@ -48,18 +60,6 @@
       "titular": "La crisis de vivienda mata y las personas migrantes, sorpresa, no son los culpables sino las víctimas",
       "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/crisis-vivienda-mata-personas-migrantes-sorpresa-no-son-culpables-victimas_132_13716588.html",
       "fecha": "Fri, 04 Dec 2026 11:17:14 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La vivienda sube un 12% respecto al año pasado y un 33% acumulado desde 2024",
-      "enlace": "https://www.eldiario.es/economia/vivienda-sube-12-respecto-ano-pasado-33-acumulado-2024_1_13716264.html",
-      "fecha": "Fri, 04 Dec 2026 09:40:28 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La web que te explica cómo te afecta la prórroga del decreto de vivienda, en vilo por PP y Vox",
-      "enlace": "https://www.eldiario.es/economia/web-explica-afecta-prorroga-decreto-vivienda-vilo-pp-vox_1_13697275.html",
-      "fecha": "Thu, 03 Dec 2026 20:58:11 +0000"
     }
   ]
 }
