@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-08T21:05:26.153Z",
+  "actualizado": "2026-12-09T19:52:45.748Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La Reserva Federal desoye a Trump y vuelve a subir los tipos de interés un cuarto de punto ante la escalada de la inflación",
+      "enlace": "https://www.eldiario.es/economia/reserva-federal-desoye-trump-vuelve-subir-tipos-interes-cuarto-punto-escalada-inflacion_1_13724883.html",
+      "fecha": "Wed, 09 Dec 2026 19:01:10 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Vox vuelve a poner el foco en las pensiones y señala el \"chollo\" de jubilarse en España",
+      "enlace": "https://www.eldiario.es/economia/vox-vuelve-poner-foco-pensiones-senala-chollo-jubilarse-espana_1_13725041.html",
+      "fecha": "Wed, 09 Dec 2026 16:48:33 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Uno de cada cuatro pisos en España se vende en portales por más de medio millón de euros",
+      "enlace": "https://www.eldiario.es/economia/cuatro-pisos-espana-vende-portales-medio-millon-euros_1_13723660.html",
+      "fecha": "Wed, 09 Dec 2026 13:44:02 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Impedir el acceso a vehículos conectados o más rapidez para aprobar aranceles: la UE refuerza sus herramientas de defensa comercial",
+      "enlace": "https://www.eldiario.es/economia/impedir-acceso-vehiculos-conectados-rapidez-aprobar-aranceles-ue-refuerza-herramientas-defensa-comercial_1_13723877.html",
+      "fecha": "Wed, 09 Dec 2026 13:34:49 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Facua denuncia a Ryanair ante Consumo por publicitar como destino marroquí una ciudad en el Sáhara Occidental",
+      "enlace": "https://www.eldiario.es/economia/facua-denuncia-ryanair-consumo-publicitar-destino-marroqui-ciudad-sahara-occidental_1_13723655.html",
+      "fecha": "Wed, 09 Dec 2026 10:37:00 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Spotify recortará unos 400 empleos, el 5% de su plantilla",
+      "enlace": "https://www.eldiario.es/economia/spotify-recortara-400-empleos-5-plantilla_1_13723328.html",
+      "fecha": "Wed, 09 Dec 2026 08:53:21 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "EEUU y China se retan en una justa sin cuartel por controlar los eslabones competitivos de la IA",
@@ -24,42 +60,6 @@
       "titular": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
       "enlace": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
       "fecha": "Mon, 07 Dec 2026 14:25:02 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Renunciar a los últimos cuatro reales decretos-ley, otra lección democrática",
-      "enlace": "https://www.eldiario.es/economia/renunciar-ultimos-cuatro-reales-decretos-ley-leccion-democratica_129_13717196.html",
-      "fecha": "Sun, 06 Dec 2026 21:35:33 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Desprotección de inquilinos, desahuciados y migrantes: la derecha amenaza el artículo 47 de la Constitución",
-      "enlace": "https://www.eldiario.es/economia/desproteccion-inquilinos-desahuciados-migrantes-derecha-amenaza-articulo-47-constitucion_1_13716768.html",
-      "fecha": "Sun, 06 Dec 2026 21:35:28 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Banco de España analiza un posible crash de la IA similar al de las puntocom",
-      "enlace": "https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html",
-      "fecha": "Sat, 05 Dec 2026 20:51:49 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La derecha prepara la venta de paquetes del Estado en el Ibex con 50 de sus consejeros y directivos en el punto de mira",
-      "enlace": "https://www.eldiario.es/economia/derecha-prepara-venta-paquetes-ibex-50-consejeros-directivos-punto-mira_1_13711912.html",
-      "fecha": "Fri, 04 Dec 2026 21:14:51 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Foro Económico de Davos elige a Christine Lagarde como su nueva presidenta",
-      "enlace": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
-      "fecha": "Fri, 04 Dec 2026 18:22:54 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El empleo se estanca en EEUU y se pierden 6.000 puestos de trabajo en noviembre",
-      "enlace": "https://www.eldiario.es/economia/empleo-estanca-eeuu-pierden-6-000-puestos-trabajo-noviembre_1_13717476.html",
-      "fecha": "Fri, 04 Dec 2026 13:59:40 +0000"
     }
   ]
 }
