@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-09T19:52:45.748Z",
+  "actualizado": "2026-12-10T08:42:11.541Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Viviendas iniciadas y precio de la vivienda",
+      "enlace": "https://www.eldiario.es/economia/viviendas-iniciadas-precio-vivienda_129_13723629.html",
+      "fecha": "Wed, 09 Dec 2026 21:51:59 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Trump acusa a la Reserva Federal de \"hacer todo lo posible por acabar con la mejor economía de la historia de EEUU\" tras la subida de tipos",
+      "enlace": "https://www.eldiario.es/economia/trump-acusa-reserva-federal-posible-acabar-mejor-economia-historia-eeuu-subida-tipos_1_13725735.html",
+      "fecha": "Wed, 09 Dec 2026 21:28:21 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La Reserva Federal desoye a Trump y vuelve a subir los tipos de interés un cuarto de punto ante la escalada de la inflación",
@@ -48,18 +60,6 @@
       "titular": "Las pensiones quedan en manos de una derecha más extrema que ataca dos pilares clave: los ingresos y la inmigración",
       "enlace": "https://www.eldiario.es/economia/pensiones-quedan-manos-derecha-extrema-ataca-pilares-clave-ingresos-inmigracion_1_13716198.html",
       "fecha": "Mon, 07 Dec 2026 21:10:02 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Rebajas de impuestos y tijera al gasto social: la motosierra de PP y Vox que amenaza el Estado de Bienestar",
-      "enlace": "https://www.eldiario.es/economia/rebajas-impuestos-tijera-gasto-social-motosierra-pp-vox-amenaza-bienestar_1_13716163.html",
-      "fecha": "Mon, 07 Dec 2026 21:10:02 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Hernández de Cos marca su política al frente del BCE: \"La mejor contribución para la competitividad es combatir la inflación\"",
-      "enlace": "https://www.eldiario.es/economia/hernandez-cos-marca-politica-frente-bce-mejor-contribucion-competitividad-combatir-inflacion_1_13721138.html",
-      "fecha": "Mon, 07 Dec 2026 14:25:02 +0000"
     }
   ]
 }
