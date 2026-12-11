@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-11T02:16:12.833Z",
+  "actualizado": "2026-12-11T22:47:17.583Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "China arrebata a Europa el cetro de potencia comercial y le gana cuota industrial en su propio mercado",
+      "enlace": "https://www.eldiario.es/economia/china-arrebata-europa-cetro-potencia-comercial-le-gana-cuota-industrial-propio-mercado_129_13730205.html",
+      "fecha": "Fri, 11 Dec 2026 20:23:53 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
+      "enlace": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
+      "fecha": "Fri, 11 Dec 2026 20:23:51 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Una solución razonable en vivienda incluso para la derecha en lugar de las falsas promesas de la construcción",
+      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/solucion-razonable-vivienda-derecha-lugar-falsas-promesas-construccion_132_13729639.html",
+      "fecha": "Fri, 11 Dec 2026 11:08:11 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La UE sube los impuestos mínimos del tabaco en toda Europa y crea nuevas tasas para los vapeadores",
+      "enlace": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html",
+      "fecha": "Fri, 11 Dec 2026 11:01:17 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "CaixaBank volverá a recurrir en los tribunales el impuesto a la banca",
+      "enlace": "https://www.eldiario.es/economia/caixabank-volvera-recurrir-tribunales-impuesto-banca_1_13729421.html",
+      "fecha": "Fri, 11 Dec 2026 10:13:58 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Primera huelga de riders en toda España: CCOO llama a parar en Navidad y Año Nuevo",
+      "enlace": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
+      "fecha": "Fri, 11 Dec 2026 09:49:01 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Un asesor de Ayuso que cobra 84.703 euros anuales dirige un centro de una universidad privada",
@@ -24,42 +60,6 @@
       "titular": "Jensen Huang promete reforzar el control de los chips y se disculpa ante el Congreso de EEUU: \"Cometí un grave error personal\"",
       "enlace": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html",
       "fecha": "Thu, 10 Dec 2026 19:09:25 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La dueña de Cortefiel y Springfield compra el 65% de la marca cordobesa Silbon",
-      "enlace": "https://www.eldiario.es/economia/duena-cortefiel-springfield-compra-65-marca-cordobesa-silbon_1_13728271.html",
-      "fecha": "Thu, 10 Dec 2026 16:52:02 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Dario Amodei, CEO de Anthropic, elegido persona del año por la revista Time",
-      "enlace": "https://www.eldiario.es/economia/dario-amodei-ceo-anthropic-elegido-persona-ano-revista-time_1_13728177.html",
-      "fecha": "Thu, 10 Dec 2026 16:49:55 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Un informe del sector enfría la promesa de Feijóo de construir un millón de viviendas",
-      "enlace": "https://www.eldiario.es/economia/informe-sector-enfria-promesa-feijoo-construir-millon-viviendas_1_13727012.html",
-      "fecha": "Thu, 10 Dec 2026 12:44:03 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La nueva socimi Trajano II proyecta 2.500 viviendas de alquiler asequible en España con financiación del ICO",
-      "enlace": "https://www.eldiario.es/economia/nueva-socimi-trajano-ii-proyecta-2-500-viviendas-alquiler-asequible-espana-financiacion-ico_1_13726690.html",
-      "fecha": "Thu, 10 Dec 2026 10:55:33 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Ryanair avisa de una subida de precios de sus billetes de avión y deja en el aire su vuelta a los aeropuertos pequeños",
-      "enlace": "https://www.eldiario.es/economia/ryanair-avisa-subida-precios-billetes-avion-deja-aire-vuelta-aeropuertos-pequenos_1_13726557.html",
-      "fecha": "Thu, 10 Dec 2026 10:36:02 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La presión fiscal en España tocó máximos en 2025 con un 37,6% del PIB, pero lejos de las grandes del euro",
-      "enlace": "https://www.eldiario.es/economia/presion-fiscal-espana-toco-maximos-2025-37-6-pib-lejos-grandes-euro_1_13726373.html",
-      "fecha": "Thu, 10 Dec 2026 10:32:17 +0000"
     }
   ]
 }
