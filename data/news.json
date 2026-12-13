@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-12T21:27:37.916Z",
+  "actualizado": "2026-12-13T20:48:16.809Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "¿Qué responderán PP y Vox ante el futuro del trabajo?",
+      "enlace": "https://www.eldiario.es/economia/responderan-pp-vox-futuro-trabajo_129_13730702.html",
+      "fecha": "Sun, 13 Dec 2026 20:14:23 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La jubilación anticipada de los transportistas afronta su recta final 'in extremis' con una huelga en Navidad",
+      "enlace": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html",
+      "fecha": "Sun, 13 Dec 2026 20:14:18 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Bruselas vigilará la reversión de reformas vinculadas a los fondos europeos por parte de PP y Vox",
+      "enlace": "https://www.eldiario.es/economia/bruselas-vigilara-reversion-reformas-vinculadas-fondos-europeos-parte-pp-vox_1_13727218.html",
+      "fecha": "Sun, 13 Dec 2026 20:14:14 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Daniel Fuentes, economista: \"El enemigo de los jóvenes no son los mayores, es el mercado que no funciona\"",
@@ -42,24 +60,6 @@
       "titular": "CaixaBank volverá a recurrir en los tribunales el impuesto a la banca",
       "enlace": "https://www.eldiario.es/economia/caixabank-volvera-recurrir-tribunales-impuesto-banca_1_13729421.html",
       "fecha": "Fri, 11 Dec 2026 10:13:58 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Primera huelga de riders en toda España: CCOO llama a parar en Navidad y Año Nuevo",
-      "enlace": "https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html",
-      "fecha": "Fri, 11 Dec 2026 09:49:01 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Un asesor de Ayuso que cobra 84.703 euros anuales dirige un centro de una universidad privada",
-      "enlace": "https://www.eldiario.es/economia/asesor-ayuso-cobra-84-703-euros-anuales-dirige-centro-universidad-privada_1_13716315.html",
-      "fecha": "Thu, 10 Dec 2026 21:40:26 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Los 10.000 millones en ayudas para la compra de vivienda, congelados y pendientes del cambio de Gobierno",
-      "enlace": "https://www.eldiario.es/economia/10-000-millones-ayudas-compra-vivienda-congelados-pendientes-cambio-gobierno_1_13725055.html",
-      "fecha": "Thu, 10 Dec 2026 21:40:22 +0000"
     }
   ]
 }
