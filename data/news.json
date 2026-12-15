@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-13T20:48:16.809Z",
+  "actualizado": "2026-12-15T00:16:31.013Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Tres multas a Carrefour y dos a Danone: las sanciones por saltarse la Ley de la Cadena Alimentaria se disparan en 2026",
+      "enlace": "https://www.eldiario.es/economia/tres-multas-carrefour-danone-sanciones-saltarse-ley-cadena-alimentaria-disparan-2026_1_13725276.html",
+      "fecha": "Mon, 14 Dec 2026 21:57:02 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Quién paga de verdad los impuestos",
+      "enlace": "https://www.eldiario.es/economia/paga-impuestos_129_13735440.html",
+      "fecha": "Mon, 14 Dec 2026 21:56:59 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
+      "enlace": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+      "fecha": "Mon, 14 Dec 2026 20:59:55 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Así son los nuevos billetes de euro: ríos y aves para simbolizar \"la libertad\" y la \"conexión con la naturaleza\"",
+      "enlace": "https://www.eldiario.es/economia/son-nuevos-billetes-euro-rios-aves-simbolizar-libertad-conexion-naturaleza_1_13735911.html",
+      "fecha": "Mon, 14 Dec 2026 17:06:15 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Función Pública modifica las becas para opositores: solicitud digital, más breve y el fin de las renovaciones",
+      "enlace": "https://www.eldiario.es/economia/funcion-publica-modifica-becas-opositores-solicitud-digital-breve-renovaciones_1_13734395.html",
+      "fecha": "Mon, 14 Dec 2026 10:40:46 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La autoridad británica de Competencia prohíbe a Telefónica y sus socios adquirir Netomnia",
+      "enlace": "https://www.eldiario.es/economia/autoridad-britanica-competencia-prohibe-telefonica-socios-adquirir-netomnia_1_13734275.html",
+      "fecha": "Mon, 14 Dec 2026 10:28:16 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Los desahucios caen un 34,4% en el tercer trimestre por la bajada de impagos de alquiler",
+      "enlace": "https://www.eldiario.es/economia/desahucios-caen-34-4-tercer-trimestre-bajada-impagos-alquiler_1_13734164.html",
+      "fecha": "Mon, 14 Dec 2026 10:01:17 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+      "enlace": "https://www.eldiario.es/economia/gobierno-funciones-aprobara-martes-subida-pensiones-2027_1_13734049.html",
+      "fecha": "Mon, 14 Dec 2026 09:19:13 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "¿Qué responderán PP y Vox ante el futuro del trabajo?",
@@ -12,54 +60,6 @@
       "titular": "La jubilación anticipada de los transportistas afronta su recta final 'in extremis' con una huelga en Navidad",
       "enlace": "https://www.eldiario.es/economia/jubilacion-anticipada-transportistas-afronta-recta-final-in-extremis-huelga-navidad_1_13730208.html",
       "fecha": "Sun, 13 Dec 2026 20:14:18 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Bruselas vigilará la reversión de reformas vinculadas a los fondos europeos por parte de PP y Vox",
-      "enlace": "https://www.eldiario.es/economia/bruselas-vigilara-reversion-reformas-vinculadas-fondos-europeos-parte-pp-vox_1_13727218.html",
-      "fecha": "Sun, 13 Dec 2026 20:14:14 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Daniel Fuentes, economista: \"El enemigo de los jóvenes no son los mayores, es el mercado que no funciona\"",
-      "enlace": "https://www.eldiario.es/economia/daniel-fuentes-economista-enemigo-jovenes-no-son-mayores-mercado-no-funciona_1_13725315.html",
-      "fecha": "Sat, 12 Dec 2026 20:53:26 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "¿Trabajar más años? Un estudio concluye que \"hay salud\" para ello aunque con diferencias por renta y oficios",
-      "enlace": "https://www.eldiario.es/economia/trabajar-anos-estudio-concluye-hay-salud-diferencias-renta-oficios_1_13729419.html",
-      "fecha": "Sat, 12 Dec 2026 20:53:25 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "China arrebata a Europa el cetro de potencia comercial y le gana cuota industrial en su propio mercado",
-      "enlace": "https://www.eldiario.es/economia/china-arrebata-europa-cetro-potencia-comercial-le-gana-cuota-industrial-propio-mercado_129_13730205.html",
-      "fecha": "Fri, 11 Dec 2026 20:23:53 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
-      "enlace": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
-      "fecha": "Fri, 11 Dec 2026 20:23:51 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Una solución razonable en vivienda incluso para la derecha en lugar de las falsas promesas de la construcción",
-      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/solucion-razonable-vivienda-derecha-lugar-falsas-promesas-construccion_132_13729639.html",
-      "fecha": "Fri, 11 Dec 2026 11:08:11 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La UE sube los impuestos mínimos del tabaco en toda Europa y crea nuevas tasas para los vapeadores",
-      "enlace": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html",
-      "fecha": "Fri, 11 Dec 2026 11:01:17 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "CaixaBank volverá a recurrir en los tribunales el impuesto a la banca",
-      "enlace": "https://www.eldiario.es/economia/caixabank-volvera-recurrir-tribunales-impuesto-banca_1_13729421.html",
-      "fecha": "Fri, 11 Dec 2026 10:13:58 +0000"
     }
   ]
 }
