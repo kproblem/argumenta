@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-16T16:37:57.349Z",
+  "actualizado": "2026-12-16T23:18:43.800Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Cristóbal Cano, secretario general de UPA: \"Espero que Vox deje la ideología climática si entra en el Gobierno, gobernar no es dar un mitin\"",
+      "enlace": "https://www.eldiario.es/economia/cristobal-cano-secretario-general-upa-espero-vox-deje-ideologia-climatica-si-entra-gobierno-gobernar-no-dar-mitin_128_13741767.html",
+      "fecha": "Wed, 16 Dec 2026 20:47:16 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La patronal pide al próximo Gobierno financiar con dinero público la mitad del salario de aprendices de FP dual",
+      "enlace": "https://www.eldiario.es/economia/patronal-pide-proximo-gobierno-financiar-dinero-publico-mitad-salario-aprendices-fp-dual_1_13738521.html",
+      "fecha": "Wed, 16 Dec 2026 20:47:15 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Aena sufre un acceso no autorizado externo y la filtración de datos",
+      "enlace": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html",
+      "fecha": "Wed, 16 Dec 2026 19:34:27 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Así quedan las cuotas de los autónomos a la Seguridad Social en 2027",
+      "enlace": "https://www.eldiario.es/economia/quedan-cuotas-autonomos-seguridad-social-2027_1_13740169.html",
+      "fecha": "Wed, 16 Dec 2026 18:45:36 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La fiscalía de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Huang con una espía china",
+      "enlace": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html",
+      "fecha": "Wed, 16 Dec 2026 16:42:27 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Los transportistas anuncian huelga desde el 15 de enero por el retraso del dictamen sobre su jubilación anticipada",
@@ -15,7 +45,7 @@
     },
     {
       "medio": "elDiario.es",
-      "titular": "Venezuela ultima otro acuerdo con Repsol tras disparar las exportaciones de petróleo a España a máximos desde 2002",
+      "titular": "Venezuela firma otro acuerdo con Repsol tras disparar las exportaciones de petróleo a España a máximos desde 2002",
       "enlace": "https://www.eldiario.es/economia/venezuela-ultima-acuerdo-repsol-disparar-exportaciones-petroleo-espana-maximos-2002_1_13740243.html",
       "fecha": "Wed, 16 Dec 2026 10:40:44 +0000"
     },
@@ -30,36 +60,6 @@
       "titular": "Competencia investiga si seis empresas de mudanzas internacionales han formado un cártel para repartirse el mercado",
       "enlace": "https://www.eldiario.es/economia/competencia-investiga-si-seis-empresas-mudanzas-internacionales-han-formado-cartel-repartirse-mercado_1_13740053.html",
       "fecha": "Wed, 16 Dec 2026 09:57:12 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La compra de viviendas se hunde un 22,4% en octubre, su mayor caída en tres años",
-      "enlace": "https://www.eldiario.es/economia/compra-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos_1_13739973.html",
-      "fecha": "Wed, 16 Dec 2026 09:29:45 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Así aumentan todas las pensiones: las mínimas, no contributivas, máxima y el complemento contra la brecha de género",
-      "enlace": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html",
-      "fecha": "Wed, 16 Dec 2026 08:44:43 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Acuerdo \"agridulce\" en Bruselas por la pesca: solo 140 días de actividad pero menos recortes de capturas",
-      "enlace": "https://www.eldiario.es/economia/acuerdo-agriducle-bruselas-pesca-140-dias-actividad-recortes-capturas_1_13739769.html",
-      "fecha": "Wed, 16 Dec 2026 08:03:38 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El presupuesto de la Unión Europea y España",
-      "enlace": "https://www.eldiario.es/economia/presupuesto-union-europea-espana_129_13738603.html",
-      "fecha": "Tue, 15 Dec 2026 21:43:23 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El PP desmantelará el modelo de reguladores que impuso en 2013 para colocar a afines con la excusa de \"ahorrar\"",
-      "enlace": "https://www.eldiario.es/economia/pp-desmantelara-modelo-reguladores-impuso-2013-colocar-afines-excusa-ahorrar_1_13737718.html",
-      "fecha": "Tue, 15 Dec 2026 21:43:19 +0000"
     }
   ]
 }
