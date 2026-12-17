@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:15:29.555Z",
+  "actualizado": "2026-12-17T20:54:00.358Z",
   "series": [
     {
       "id": "paro-es-ue",
@@ -41,37 +41,6 @@
             6.1,
             6,
             6
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pib-es",
-      "titulo": "Crecimiento del PIB de España (% anual)",
-      "fuente": "Banco Mundial (NY.GDP.MKTP.KD.ZG)",
-      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ES",
-      "etiquetas": [
-        "2018",
-        "2019",
-        "2020",
-        "2021",
-        "2022",
-        "2023",
-        "2024",
-        "2025"
-      ],
-      "series": [
-        {
-          "nombre": "España",
-          "datos": [
-            2.4,
-            1.96,
-            -10.94,
-            6.68,
-            6.37,
-            2.46,
-            3.46,
-            2.82
           ]
         }
       ]

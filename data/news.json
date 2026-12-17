@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-17T12:15:30.124Z",
+  "actualizado": "2026-12-17T20:54:00.618Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Transportes traslada a los gobiernos de Madrid y Andalucía los detalles de la reapertura de la alta velocidad",
+      "enlace": "https://www.eldiario.es/economia/transportes-traslada-gobiernos-madrid-andalucia-detalles-reapertura-alta-velocidad_1_13745285.html",
+      "fecha": "Thu, 17 Dec 2026 19:51:51 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su web",
+      "enlace": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
+      "fecha": "Thu, 17 Dec 2026 17:17:48 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Acciona absorberá su filial de energía a un precio un 26% por debajo de su salida a Bolsa",
+      "enlace": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
+      "fecha": "Thu, 17 Dec 2026 15:30:54 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El secretario de Comercio de Trump anuncia ante el Senado la imputación de la espía china con la que tuvo una relación Jensen Huang, CEO de Nvidia",
+      "enlace": "https://www.eldiario.es/economia/secretario-comercio-trump-anuncia-senado-imputacion-espia-china-tuvo-relacion-jensen-huang-ceo-nvidia_1_13744329.html",
+      "fecha": "Thu, 17 Dec 2026 14:27:15 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El BCE cierra 2026 con una subida de tipos al 2,75% por el impacto en los precios de la guerra de Irán",
+      "enlace": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
+      "fecha": "Thu, 17 Dec 2026 13:15:21 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Bruselas autoriza el pago de 21.322 millones de fondos europeos a España, pero congela 1.555 millones",
+      "enlace": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
+      "fecha": "Thu, 17 Dec 2026 12:49:49 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Un tribunal condena a WiZink por cesión ilegal de trabajadores en un litigio que afecta a 119 empleados",
@@ -24,42 +60,6 @@
       "titular": "La patronal pide al próximo Gobierno financiar con dinero público la mitad del salario de aprendices de FP dual",
       "enlace": "https://www.eldiario.es/economia/patronal-pide-proximo-gobierno-financiar-dinero-publico-mitad-salario-aprendices-fp-dual_1_13738521.html",
       "fecha": "Wed, 16 Dec 2026 20:47:15 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Aena sufre un acceso no autorizado externo y la filtración de datos",
-      "enlace": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html",
-      "fecha": "Wed, 16 Dec 2026 19:34:27 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Así quedan las cuotas de los autónomos a la Seguridad Social en 2027",
-      "enlace": "https://www.eldiario.es/economia/quedan-cuotas-autonomos-seguridad-social-2027_1_13740169.html",
-      "fecha": "Wed, 16 Dec 2026 18:45:36 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La fiscalía de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Huang con una espía china",
-      "enlace": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html",
-      "fecha": "Wed, 16 Dec 2026 16:42:27 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Los transportistas anuncian huelga desde el 15 de enero por el retraso del dictamen sobre su jubilación anticipada",
-      "enlace": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html",
-      "fecha": "Wed, 16 Dec 2026 12:34:37 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Bruselas lleva a España al Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público",
-      "enlace": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html",
-      "fecha": "Wed, 16 Dec 2026 12:21:24 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Venezuela firma otro acuerdo con Repsol tras disparar las exportaciones de petróleo a España a máximos desde 2002",
-      "enlace": "https://www.eldiario.es/economia/venezuela-ultima-acuerdo-repsol-disparar-exportaciones-petroleo-espana-maximos-2002_1_13740243.html",
-      "fecha": "Wed, 16 Dec 2026 10:40:44 +0000"
     }
   ]
 }
