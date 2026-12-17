@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T23:18:43.800Z",
+  "actualizado": "2026-12-17T12:15:30.124Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Un tribunal condena a WiZink por cesión ilegal de trabajadores en un litigio que afecta a 119 empleados",
+      "enlace": "https://www.eldiario.es/economia/tribunal-condena-wizink-cesion-ilegal-trabajadores-litigio-afecta-119-empleados_1_13743648.html",
+      "fecha": "Thu, 17 Dec 2026 11:56:16 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Renfe, Ouigo e Iryo vuelven a circular entre Madrid y Andalucía 50 días después del accidente de Urda",
+      "enlace": "https://www.eldiario.es/economia/renfe-ouigo-e-iryo-vuelven-circular-madrid-andalucia-50-dias-despues-accidente-urda_1_13742650.html",
+      "fecha": "Thu, 17 Dec 2026 06:46:39 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Cristóbal Cano, secretario general de UPA: \"Espero que Vox deje la ideología climática si entra en el Gobierno, gobernar no es dar un mitin\"",
@@ -48,18 +60,6 @@
       "titular": "Venezuela firma otro acuerdo con Repsol tras disparar las exportaciones de petróleo a España a máximos desde 2002",
       "enlace": "https://www.eldiario.es/economia/venezuela-ultima-acuerdo-repsol-disparar-exportaciones-petroleo-espana-maximos-2002_1_13740243.html",
       "fecha": "Wed, 16 Dec 2026 10:40:44 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Gobierno de Fujimori quiere reducir los días festivos laborales en Perú: \"Hacen mucho daño\"",
-      "enlace": "https://www.eldiario.es/economia/gobierno-fujimori-quiere-reducir-dias-festivos-laborales-peru-dano_1_13740246.html",
-      "fecha": "Wed, 16 Dec 2026 10:36:46 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Competencia investiga si seis empresas de mudanzas internacionales han formado un cártel para repartirse el mercado",
-      "enlace": "https://www.eldiario.es/economia/competencia-investiga-si-seis-empresas-mudanzas-internacionales-han-formado-cartel-repartirse-mercado_1_13740053.html",
-      "fecha": "Wed, 16 Dec 2026 09:57:12 +0000"
     }
   ]
 }
