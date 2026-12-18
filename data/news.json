@@ -1,65 +1,65 @@
 {
-  "actualizado": "2026-12-18T11:55:29.218Z",
+  "actualizado": "2026-12-18T20:55:01.484Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Europa mantiene su conexión con las energías verdes para corregir su déficit competitivo con EEUU y China",
+      "enlace": "https://www.eldiario.es/economia/europa-mantiene-conexion-energias-verdes-corregir-deficit-competitivo-eeuu-china_129_13745623.html",
+      "fecha": "Fri, 18 Dec 2026 20:42:13 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Cuando la pobreza te atrapa aunque tengas trabajo: “Arriesgamos muchas cosas por la necesidad”",
+      "enlace": "https://www.eldiario.es/economia/pobreza-atrapa-tengas-trabajo-arriesgamos-cosas-necesidad_1_13747285.html",
+      "fecha": "Fri, 18 Dec 2026 20:42:11 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Renfe sufre un ciberataque y confirma el robo de datos personales de sus clientes",
+      "enlace": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
+      "fecha": "Fri, 18 Dec 2026 17:50:46 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Amancio Ortega ultima la compra de un 10% de la dueña de los oleoductos españoles a CVC",
+      "enlace": "https://www.eldiario.es/economia/amancio-ortega-ultima-compra-10-duena-oleoductos-espanoles-cvc_1_13747464.html",
+      "fecha": "Fri, 18 Dec 2026 16:48:28 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Konecta quiere echar a 300 trabajadores que atendían llamadas de la Agencia Tributaria sin pagar sus despidos",
+      "enlace": "https://www.eldiario.es/economia/konecta-quiere-echar-300-trabajadores-atendian-llamadas-agencia-tributaria-pagar-despidos_1_13747121.html",
+      "fecha": "Fri, 18 Dec 2026 15:31:22 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Condena a Ryanair y CCOO a pagar 7.501 euros a una trabajadora por exigir su afiliación para tener mejoras laborales",
+      "enlace": "https://www.eldiario.es/economia/condena-ryanair-ccoo-pagar-7-501-euros-trabajadora-exigir-afiliacion-mejoras-laborales_1_13746400.html",
+      "fecha": "Fri, 18 Dec 2026 13:11:56 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Lo político es personal: millones de personas no saben cuándo les podrán echar de sus casas",
+      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/politico-personal-millones-personas-no-les-podran-echar-casas_1_13746423.html",
+      "fecha": "Fri, 18 Dec 2026 12:22:26 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Adif asegura que la línea Madrid-Sevilla ha abierto con \"todas las garantías de seguridad\" y es una \"decisión técnica\"",
+      "enlace": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
+      "fecha": "Fri, 18 Dec 2026 12:11:25 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "UGT exige un Pacto de Vivienda al nuevo Gobierno ante un alquiler que se lleva casi el 100% del sueldo en las capitales",
+      "enlace": "https://www.eldiario.es/economia/ugt-pide-negociar-pacto-vivienda-nuevo-gobierno-pp-alquiler-lleva-100-sueldo-medio-capitales_1_13746045.html",
+      "fecha": "Fri, 18 Dec 2026 11:54:51 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
       "enlace": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
       "fecha": "Fri, 18 Dec 2026 11:00:03 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Mercadona subirá el sueldo de su plantilla un 6,5% más IPC, equivalente a 1.300 millones de euros",
-      "enlace": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html",
-      "fecha": "Fri, 18 Dec 2026 10:10:29 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Gobierno valora prorrogar el escudo antiopas y las ayudas por la guerra en Irán en su último Consejo de Ministros",
-      "enlace": "https://www.eldiario.es/economia/gobierno-valora-prorrogar-escudo-antiopas-ayudas-guerra-iran-ultimo-consejo-ministros_1_13745681.html",
-      "fecha": "Fri, 18 Dec 2026 10:05:14 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones",
-      "enlace": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html",
-      "fecha": "Fri, 18 Dec 2026 09:35:45 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Nueva York se convierte en la primera ciudad de EEUU que limita la subcontratación del reparto de Amazon",
-      "enlace": "https://www.eldiario.es/economia/nueva-york-aprueba-proyecto-ley-limita-subcontratacion-repartidores-amazon_1_13745604.html",
-      "fecha": "Fri, 18 Dec 2026 08:23:42 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "California prohíbe las encimeras de cuarzo por los casos de enfermedades pulmonares de los trabajadores",
-      "enlace": "https://www.eldiario.es/economia/california-aprueba-prohibicion-encimeras-cuarzo-casos-enfermedades-pulmonares-trabajadores_1_13745491.html",
-      "fecha": "Fri, 18 Dec 2026 03:29:16 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Menos ansiedad, mejor sueño y más eficientes: así es la semana laboral de cuatro días de funcionarios en Portugal",
-      "enlace": "https://www.eldiario.es/economia/ansiedad-mejor-sueno-eficientes-semana-laboral-cuatro-dias-funcionarios-portugal_1_13744644.html",
-      "fecha": "Thu, 17 Dec 2026 21:11:58 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Transportes traslada a los gobiernos de Madrid y Andalucía los detalles de la reapertura de la alta velocidad",
-      "enlace": "https://www.eldiario.es/economia/transportes-traslada-gobiernos-madrid-andalucia-detalles-reapertura-alta-velocidad_1_13745285.html",
-      "fecha": "Thu, 17 Dec 2026 19:51:51 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su web",
-      "enlace": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
-      "fecha": "Thu, 17 Dec 2026 17:17:48 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Acciona absorberá su filial de energía a un precio un 26% por debajo de su salida a Bolsa",
-      "enlace": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
-      "fecha": "Thu, 17 Dec 2026 15:30:54 +0000"
     }
   ]
 }
