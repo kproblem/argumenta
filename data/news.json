@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-17T20:54:00.618Z",
+  "actualizado": "2026-12-18T11:55:29.218Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
+      "enlace": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
+      "fecha": "Fri, 18 Dec 2026 11:00:03 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Mercadona subirá el sueldo de su plantilla un 6,5% más IPC, equivalente a 1.300 millones de euros",
+      "enlace": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html",
+      "fecha": "Fri, 18 Dec 2026 10:10:29 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Gobierno valora prorrogar el escudo antiopas y las ayudas por la guerra en Irán en su último Consejo de Ministros",
+      "enlace": "https://www.eldiario.es/economia/gobierno-valora-prorrogar-escudo-antiopas-ayudas-guerra-iran-ultimo-consejo-ministros_1_13745681.html",
+      "fecha": "Fri, 18 Dec 2026 10:05:14 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La firma de hipotecas cae casi un 20 % en octubre, hasta las 41.626 operaciones",
+      "enlace": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html",
+      "fecha": "Fri, 18 Dec 2026 09:35:45 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Nueva York se convierte en la primera ciudad de EEUU que limita la subcontratación del reparto de Amazon",
+      "enlace": "https://www.eldiario.es/economia/nueva-york-aprueba-proyecto-ley-limita-subcontratacion-repartidores-amazon_1_13745604.html",
+      "fecha": "Fri, 18 Dec 2026 08:23:42 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "California prohíbe las encimeras de cuarzo por los casos de enfermedades pulmonares de los trabajadores",
+      "enlace": "https://www.eldiario.es/economia/california-aprueba-prohibicion-encimeras-cuarzo-casos-enfermedades-pulmonares-trabajadores_1_13745491.html",
+      "fecha": "Fri, 18 Dec 2026 03:29:16 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Menos ansiedad, mejor sueño y más eficientes: así es la semana laboral de cuatro días de funcionarios en Portugal",
+      "enlace": "https://www.eldiario.es/economia/ansiedad-mejor-sueno-eficientes-semana-laboral-cuatro-dias-funcionarios-portugal_1_13744644.html",
+      "fecha": "Thu, 17 Dec 2026 21:11:58 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Transportes traslada a los gobiernos de Madrid y Andalucía los detalles de la reapertura de la alta velocidad",
@@ -18,48 +60,6 @@
       "titular": "Acciona absorberá su filial de energía a un precio un 26% por debajo de su salida a Bolsa",
       "enlace": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
       "fecha": "Thu, 17 Dec 2026 15:30:54 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El secretario de Comercio de Trump anuncia ante el Senado la imputación de la espía china con la que tuvo una relación Jensen Huang, CEO de Nvidia",
-      "enlace": "https://www.eldiario.es/economia/secretario-comercio-trump-anuncia-senado-imputacion-espia-china-tuvo-relacion-jensen-huang-ceo-nvidia_1_13744329.html",
-      "fecha": "Thu, 17 Dec 2026 14:27:15 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El BCE cierra 2026 con una subida de tipos al 2,75% por el impacto en los precios de la guerra de Irán",
-      "enlace": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
-      "fecha": "Thu, 17 Dec 2026 13:15:21 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Bruselas autoriza el pago de 21.322 millones de fondos europeos a España, pero congela 1.555 millones",
-      "enlace": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
-      "fecha": "Thu, 17 Dec 2026 12:49:49 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Un tribunal condena a WiZink por cesión ilegal de trabajadores en un litigio que afecta a 119 empleados",
-      "enlace": "https://www.eldiario.es/economia/tribunal-condena-wizink-cesion-ilegal-trabajadores-litigio-afecta-119-empleados_1_13743648.html",
-      "fecha": "Thu, 17 Dec 2026 11:56:16 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Renfe, Ouigo e Iryo vuelven a circular entre Madrid y Andalucía 50 días después del accidente de Urda",
-      "enlace": "https://www.eldiario.es/economia/renfe-ouigo-e-iryo-vuelven-circular-madrid-andalucia-50-dias-despues-accidente-urda_1_13742650.html",
-      "fecha": "Thu, 17 Dec 2026 06:46:39 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Cristóbal Cano, secretario general de UPA: \"Espero que Vox deje la ideología climática si entra en el Gobierno, gobernar no es dar un mitin\"",
-      "enlace": "https://www.eldiario.es/economia/cristobal-cano-secretario-general-upa-espero-vox-deje-ideologia-climatica-si-entra-gobierno-gobernar-no-dar-mitin_128_13741767.html",
-      "fecha": "Wed, 16 Dec 2026 20:47:16 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La patronal pide al próximo Gobierno financiar con dinero público la mitad del salario de aprendices de FP dual",
-      "enlace": "https://www.eldiario.es/economia/patronal-pide-proximo-gobierno-financiar-dinero-publico-mitad-salario-aprendices-fp-dual_1_13738521.html",
-      "fecha": "Wed, 16 Dec 2026 20:47:15 +0000"
     }
   ]
 }
