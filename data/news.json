@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-19T11:24:15.284Z",
+  "actualizado": "2026-12-19T20:00:31.590Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "El gigante de la paquetería GLS denuncia un ciberataque que ha extraído teléfonos, direcciones y nombres de destinarios de envíos",
+      "enlace": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
+      "fecha": "Sat, 19 Dec 2026 12:03:53 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Europa mantiene su conexión con las energías verdes para corregir su déficit competitivo con EEUU y China",
@@ -54,12 +60,6 @@
       "titular": "UGT exige un Pacto de Vivienda al nuevo Gobierno ante un alquiler que se lleva casi el 100% del sueldo en las capitales",
       "enlace": "https://www.eldiario.es/economia/ugt-pide-negociar-pacto-vivienda-nuevo-gobierno-pp-alquiler-lleva-100-sueldo-medio-capitales_1_13746045.html",
       "fecha": "Fri, 18 Dec 2026 11:54:51 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
-      "enlace": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
-      "fecha": "Fri, 18 Dec 2026 11:00:03 +0000"
     }
   ]
 }
