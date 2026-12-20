@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-19T20:00:31.590Z",
+  "actualizado": "2026-12-20T11:30:34.911Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "David, desahuciado el mismo día que Maricarmen, sigue en lucha contra Morgan Stanley",
+      "enlace": "https://www.eldiario.es/economia/david-desahuciado-dia-maricarmen-sigue-lucha-morgan-stanley_1_13734712.html",
+      "fecha": "Sat, 19 Dec 2026 20:41:45 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "El gigante de la paquetería GLS denuncia un ciberataque que ha extraído teléfonos, direcciones y nombres de destinarios de envíos",
@@ -54,12 +60,6 @@
       "titular": "Adif asegura que la línea Madrid-Sevilla ha abierto con \"todas las garantías de seguridad\" y es una \"decisión técnica\"",
       "enlace": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
       "fecha": "Fri, 18 Dec 2026 12:11:25 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "UGT exige un Pacto de Vivienda al nuevo Gobierno ante un alquiler que se lleva casi el 100% del sueldo en las capitales",
-      "enlace": "https://www.eldiario.es/economia/ugt-pide-negociar-pacto-vivienda-nuevo-gobierno-pp-alquiler-lleva-100-sueldo-medio-capitales_1_13746045.html",
-      "fecha": "Fri, 18 Dec 2026 11:54:51 +0000"
     }
   ]
 }
