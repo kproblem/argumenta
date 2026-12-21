@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-20T20:24:28.261Z",
+  "actualizado": "2026-12-21T14:01:41.341Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Cosentino dejará de producir con sílice tras la prohibición en California y disparar las indemnizaciones a trabajadores",
+      "enlace": "https://www.eldiario.es/economia/cosentino-dejara-producir-silice-prohibicion-california-disparar-indemnizaciones-trabajadores_1_13750258.html",
+      "fecha": "Mon, 21 Dec 2026 13:18:38 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Gobierno da luz verde al nuevo mapa concesional de autobuses: estas son las 34 rutas",
+      "enlace": "https://www.eldiario.es/economia/gobierno-da-luz-verde-nuevo-mapa-concesional-autobuses-son-34-rutas_1_13751037.html",
+      "fecha": "Mon, 21 Dec 2026 12:51:14 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Gobierno retira medallas a franquistas como Pilar Primo de Rivera, líder de la Sección Femenina, y el Sindicato Vertical",
+      "enlace": "https://www.eldiario.es/economia/gobierno-retira-medallas-franquistas-pilar-primo-rivera-lider-seccion-femenina-sindicato-vertical_1_13750889.html",
+      "fecha": "Mon, 21 Dec 2026 12:44:22 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Gobierno prorroga un mes la prohibición de cortes de suministros a vulnerables y las rebajas en gasolina y diésel",
+      "enlace": "https://www.eldiario.es/economia/gobierno-funciones-prorroga-mes-prohibicion-cortes-suministros-vulnerables_1_13750558.html",
+      "fecha": "Mon, 21 Dec 2026 10:56:53 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "CaixaBank compra Cetelem Portugal por 620 millones para reforzarse en el negocio de créditos al consumo",
+      "enlace": "https://www.eldiario.es/economia/caixabank-compra-cetelem-portugal-620-millones-reforzarse-negocio-creditos-consumo_1_13750035.html",
+      "fecha": "Mon, 21 Dec 2026 07:35:39 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La revuelta que viene en los medios de comunicación",
+      "enlace": "https://www.eldiario.es/economia/revuelta-viene-medios-comunicacion_129_13746667.html",
+      "fecha": "Sun, 20 Dec 2026 20:24:12 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Grandes fortunas, una empresa australiana y otra del Ibex: los nuevos proyectos de tierras raras en España",
+      "enlace": "https://www.eldiario.es/economia/grandes-fortunas-empresa-australiana-ibex-nuevos-proyectos-tierras-raras-espana_1_13743352.html",
+      "fecha": "Sun, 20 Dec 2026 20:24:11 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Cómo el Ozempic está cambiando el gran consumo: menos gasto en alimentación y adiós a las tallas 4XL",
+      "enlace": "https://www.eldiario.es/economia/ozempic-cambiando-gran-consumo-gasto-alimentacion-adios-tallas-4xl_1_13747179.html",
+      "fecha": "Sun, 20 Dec 2026 20:24:10 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "David, desahuciado el mismo día que Maricarmen, sigue en lucha contra Morgan Stanley",
@@ -12,54 +60,6 @@
       "titular": "El gigante de la paquetería GLS denuncia un ciberataque que ha extraído teléfonos, direcciones y nombres de destinarios de envíos",
       "enlace": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
       "fecha": "Sat, 19 Dec 2026 12:03:53 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Europa mantiene su conexión con las energías verdes para corregir su déficit competitivo con EEUU y China",
-      "enlace": "https://www.eldiario.es/economia/europa-mantiene-conexion-energias-verdes-corregir-deficit-competitivo-eeuu-china_129_13745623.html",
-      "fecha": "Fri, 18 Dec 2026 20:42:13 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Cuando la pobreza te atrapa aunque tengas trabajo: “Arriesgamos muchas cosas por la necesidad”",
-      "enlace": "https://www.eldiario.es/economia/pobreza-atrapa-tengas-trabajo-arriesgamos-cosas-necesidad_1_13747285.html",
-      "fecha": "Fri, 18 Dec 2026 20:42:11 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Renfe sufre un ciberataque y confirma el robo de datos personales de sus clientes",
-      "enlace": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
-      "fecha": "Fri, 18 Dec 2026 17:50:46 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Amancio Ortega ultima la compra de un 10% de la dueña de los oleoductos españoles a CVC",
-      "enlace": "https://www.eldiario.es/economia/amancio-ortega-ultima-compra-10-duena-oleoductos-espanoles-cvc_1_13747464.html",
-      "fecha": "Fri, 18 Dec 2026 16:48:28 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Konecta quiere echar a 300 trabajadores que atendían llamadas de la Agencia Tributaria sin pagar sus despidos",
-      "enlace": "https://www.eldiario.es/economia/konecta-quiere-echar-300-trabajadores-atendian-llamadas-agencia-tributaria-pagar-despidos_1_13747121.html",
-      "fecha": "Fri, 18 Dec 2026 15:31:22 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Condena a Ryanair y CCOO a pagar 7.501 euros a una trabajadora por exigir su afiliación para tener mejoras laborales",
-      "enlace": "https://www.eldiario.es/economia/condena-ryanair-ccoo-pagar-7-501-euros-trabajadora-exigir-afiliacion-mejoras-laborales_1_13746400.html",
-      "fecha": "Fri, 18 Dec 2026 13:11:56 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Lo político es personal: millones de personas no saben cuándo les podrán echar de sus casas",
-      "enlace": "https://www.eldiario.es/economia/una-casa-para-vivir/politico-personal-millones-personas-no-les-podran-echar-casas_1_13746423.html",
-      "fecha": "Fri, 18 Dec 2026 12:22:26 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Adif asegura que la línea Madrid-Sevilla ha abierto con \"todas las garantías de seguridad\" y es una \"decisión técnica\"",
-      "enlace": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
-      "fecha": "Fri, 18 Dec 2026 12:11:25 +0000"
     }
   ]
 }
