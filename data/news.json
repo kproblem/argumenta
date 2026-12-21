@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-21T14:01:41.341Z",
+  "actualizado": "2026-12-21T23:24:35.618Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Matar moscas a cañonazos: el BCE frente a la inflación energética",
+      "enlace": "https://www.eldiario.es/economia/matar-moscas-canonazos-bce-frente-inflacion-energetica_129_13750974.html",
+      "fecha": "Mon, 21 Dec 2026 21:01:57 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Congreso debate la traca final de medidas sociales de Sánchez antes de ceder el testigo a la mayoría de PP y Vox",
+      "enlace": "https://www.eldiario.es/economia/congreso-debate-traca-final-medidas-sociales-sanchez-ceder-testigo-mayoria-pp-vox_1_13751483.html",
+      "fecha": "Mon, 21 Dec 2026 21:01:54 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Cosentino dejará de producir con sílice tras la prohibición en California y disparar las indemnizaciones a trabajadores",
@@ -48,18 +60,6 @@
       "titular": "Cómo el Ozempic está cambiando el gran consumo: menos gasto en alimentación y adiós a las tallas 4XL",
       "enlace": "https://www.eldiario.es/economia/ozempic-cambiando-gran-consumo-gasto-alimentacion-adios-tallas-4xl_1_13747179.html",
       "fecha": "Sun, 20 Dec 2026 20:24:10 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "David, desahuciado el mismo día que Maricarmen, sigue en lucha contra Morgan Stanley",
-      "enlace": "https://www.eldiario.es/economia/david-desahuciado-dia-maricarmen-sigue-lucha-morgan-stanley_1_13734712.html",
-      "fecha": "Sat, 19 Dec 2026 20:41:45 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El gigante de la paquetería GLS denuncia un ciberataque que ha extraído teléfonos, direcciones y nombres de destinarios de envíos",
-      "enlace": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-      "fecha": "Sat, 19 Dec 2026 12:03:53 +0000"
     }
   ]
 }
