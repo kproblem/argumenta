@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-22T13:22:06.616Z",
+  "actualizado": "2026-12-22T21:47:33.465Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "No hay agujero fiscal en España",
+      "enlace": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
+      "fecha": "Tue, 22 Dec 2026 20:30:25 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
+      "enlace": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html",
+      "fecha": "Tue, 22 Dec 2026 15:45:11 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Congreso da luz verde al impuesto a la banca, la rebaja fiscal para autónomos y las ayudas al transporte",
+      "enlace": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html",
+      "fecha": "Tue, 22 Dec 2026 14:04:04 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Congreso aprueba la subida del 3,5% de las pensiones y la prórroga de las cuotas de autónomos de 2027",
+      "enlace": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html",
+      "fecha": "Tue, 22 Dec 2026 14:03:37 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027",
+      "enlace": "https://www.eldiario.es/economia/claves-descuentos-transporte-abonos-viajeros-habituales-2027_1_13753671.html",
+      "fecha": "Tue, 22 Dec 2026 14:03:18 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "20 semanas por nacimiento y 10 días por duelo: los nuevos permisos que ha convalidado la Diputación Permanente",
+      "enlace": "https://www.eldiario.es/economia/20-semanas-nacimiento-10-dias-duelo-nuevos-permisos-convalidado-diputacion-permanente_1_13752977.html",
+      "fecha": "Tue, 22 Dec 2026 14:00:54 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La aerolínea Plus Ultra comunica el despido de 648 empleados, toda su plantilla",
@@ -24,42 +60,6 @@
       "titular": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca durante 2027",
       "enlace": "https://www.eldiario.es/economia/pnv-junts-confirman-votaran-favor-prorrogar-impuesto-banca-durante-2027_1_13751754.html",
       "fecha": "Tue, 22 Dec 2026 09:06:21 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Matar moscas a cañonazos: el BCE frente a la inflación energética",
-      "enlace": "https://www.eldiario.es/economia/matar-moscas-canonazos-bce-frente-inflacion-energetica_129_13750974.html",
-      "fecha": "Mon, 21 Dec 2026 21:01:57 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Congreso debate la traca final de medidas sociales de Sánchez antes de ceder el testigo a la mayoría de PP y Vox",
-      "enlace": "https://www.eldiario.es/economia/congreso-debate-traca-final-medidas-sociales-sanchez-ceder-testigo-mayoria-pp-vox_1_13751483.html",
-      "fecha": "Mon, 21 Dec 2026 21:01:54 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Cosentino dejará de producir con sílice tras la prohibición en California y disparar las indemnizaciones a trabajadores",
-      "enlace": "https://www.eldiario.es/economia/cosentino-dejara-producir-silice-prohibicion-california-disparar-indemnizaciones-trabajadores_1_13750258.html",
-      "fecha": "Mon, 21 Dec 2026 13:18:38 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Gobierno da luz verde al nuevo mapa concesional de autobuses: estas son las 34 rutas",
-      "enlace": "https://www.eldiario.es/economia/gobierno-da-luz-verde-nuevo-mapa-concesional-autobuses-son-34-rutas_1_13751037.html",
-      "fecha": "Mon, 21 Dec 2026 12:51:14 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Gobierno retira medallas a franquistas como Pilar Primo de Rivera, líder de la Sección Femenina, y el Sindicato Vertical",
-      "enlace": "https://www.eldiario.es/economia/gobierno-retira-medallas-franquistas-pilar-primo-rivera-lider-seccion-femenina-sindicato-vertical_1_13750889.html",
-      "fecha": "Mon, 21 Dec 2026 12:44:22 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Gobierno prorroga un mes la prohibición de cortes de suministros a vulnerables y las rebajas en gasolina y diésel",
-      "enlace": "https://www.eldiario.es/economia/gobierno-funciones-prorroga-mes-prohibicion-cortes-suministros-vulnerables_1_13750558.html",
-      "fecha": "Mon, 21 Dec 2026 10:56:53 +0000"
     }
   ]
 }
