@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-22T21:47:33.465Z",
+  "actualizado": "2026-12-23T12:59:35.491Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La gasolina cae a mínimos anuales y el precio mayorista de la luz se dispara en diciembre",
+      "enlace": "https://www.eldiario.es/economia/gasolina-cae-minimos-anuales-precio-mayorista-luz-dispara-diciembre_1_13756113.html",
+      "fecha": "Wed, 23 Dec 2026 12:27:31 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
+      "enlace": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
+      "fecha": "Wed, 23 Dec 2026 11:28:18 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
+      "enlace": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
+      "fecha": "Wed, 23 Dec 2026 10:42:07 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La AIE avisa de que los efectos del \"nuevo mundo energético\" por la guerra de Irán se notarán más a partir de 2027",
+      "enlace": "https://www.eldiario.es/economia/aie-avisa-efectos-nuevo-mundo-energetico-guerra-iran-notaran-partir-2027_1_13755595.html",
+      "fecha": "Wed, 23 Dec 2026 10:35:39 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
+      "enlace": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+      "fecha": "Wed, 23 Dec 2026 08:00:05 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "No hay agujero fiscal en España",
@@ -30,36 +60,6 @@
       "titular": "Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027",
       "enlace": "https://www.eldiario.es/economia/claves-descuentos-transporte-abonos-viajeros-habituales-2027_1_13753671.html",
       "fecha": "Tue, 22 Dec 2026 14:03:18 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "20 semanas por nacimiento y 10 días por duelo: los nuevos permisos que ha convalidado la Diputación Permanente",
-      "enlace": "https://www.eldiario.es/economia/20-semanas-nacimiento-10-dias-duelo-nuevos-permisos-convalidado-diputacion-permanente_1_13752977.html",
-      "fecha": "Tue, 22 Dec 2026 14:00:54 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La aerolínea Plus Ultra comunica el despido de 648 empleados, toda su plantilla",
-      "enlace": "https://www.eldiario.es/economia/aerolinea-plus-ultra-comunica-despido-648-empleados-plantilla_1_13753835.html",
-      "fecha": "Tue, 22 Dec 2026 13:13:40 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Supremo zanja el fichaje frustrado de Andrea Orcel por Banco Santander y rebaja a 41 millones su indemnización",
-      "enlace": "https://www.eldiario.es/economia/supremo-zanja-fichaje-frustrado-andrea-orcel-banco-santander-rebaja-41-millones-indemnizacion_1_13753768.html",
-      "fecha": "Tue, 22 Dec 2026 12:59:03 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La Comisión Europea hace oficial el último pago de 25.900 millones de euros de los fondos Next Gen para España",
-      "enlace": "https://www.eldiario.es/economia/comision-europea-oficial-ultimo-pago-25-900-millones-euros-fondos-next-gen-espana_1_13753307.html",
-      "fecha": "Tue, 22 Dec 2026 11:54:23 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca durante 2027",
-      "enlace": "https://www.eldiario.es/economia/pnv-junts-confirman-votaran-favor-prorrogar-impuesto-banca-durante-2027_1_13751754.html",
-      "fecha": "Tue, 22 Dec 2026 09:06:21 +0000"
     }
   ]
 }
