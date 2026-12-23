@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-23T12:59:35.491Z",
+  "actualizado": "2026-12-23T21:47:27.457Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La banca sube su apuesta por el crédito al consumo en plenas compras navideñas y con una ley que limita los intereses",
+      "enlace": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html",
+      "fecha": "Wed, 23 Dec 2026 20:38:43 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "¿Noche de Paz? 2026 concluye con más de 130 conflictos armados y gastos militares récord",
+      "enlace": "https://www.eldiario.es/economia/noche-paz-2026-concluye-130-conflictos-armados-gastos-militares-record_129_13755593.html",
+      "fecha": "Wed, 23 Dec 2026 20:38:42 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
+      "enlace": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html",
+      "fecha": "Wed, 23 Dec 2026 15:56:37 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Supremo anula el decreto de Trabajo para reactivar el Consejo de Responsabilidad Social de las Empresas",
+      "enlace": "https://www.eldiario.es/economia/supremo-anula-decreto-trabajo-reactivar-consejo-responsabilidad-social-empresas_1_13756760.html",
+      "fecha": "Wed, 23 Dec 2026 15:49:23 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La gasolina cae a mínimos anuales y el precio mayorista de la luz se dispara en diciembre",
@@ -36,30 +60,6 @@
       "titular": "No hay agujero fiscal en España",
       "enlace": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
       "fecha": "Tue, 22 Dec 2026 20:30:25 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Banco Santander cierra con CCOO y FITC en 1.730 los afectados por el ERE en su filial tecnológica",
-      "enlace": "https://www.eldiario.es/economia/banco-santander-cierra-ccoo-fitc-1-730-afectados-ere-filial-tecnologica_1_13754315.html",
-      "fecha": "Tue, 22 Dec 2026 15:45:11 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Congreso da luz verde al impuesto a la banca, la rebaja fiscal para autónomos y las ayudas al transporte",
-      "enlace": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html",
-      "fecha": "Tue, 22 Dec 2026 14:04:04 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Congreso aprueba la subida del 3,5% de las pensiones y la prórroga de las cuotas de autónomos de 2027",
-      "enlace": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html",
-      "fecha": "Tue, 22 Dec 2026 14:03:37 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027",
-      "enlace": "https://www.eldiario.es/economia/claves-descuentos-transporte-abonos-viajeros-habituales-2027_1_13753671.html",
-      "fecha": "Tue, 22 Dec 2026 14:03:18 +0000"
     }
   ]
 }
