@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-23T21:47:27.457Z",
+  "actualizado": "2026-12-24T13:07:35.118Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
+      "enlace": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
+      "fecha": "Thu, 24 Dec 2026 08:28:30 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La banca sube su apuesta por el crédito al consumo en plenas compras navideñas y con una ley que limita los intereses",
@@ -54,12 +60,6 @@
       "titular": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
       "enlace": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
       "fecha": "Wed, 23 Dec 2026 08:00:05 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "No hay agujero fiscal en España",
-      "enlace": "https://www.eldiario.es/economia/no-hay-agujero-fiscal-espana_129_13754236.html",
-      "fecha": "Tue, 22 Dec 2026 20:30:25 +0000"
     }
   ]
 }
