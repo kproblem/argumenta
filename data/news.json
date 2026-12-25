@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-25T12:58:39.701Z",
+  "actualizado": "2026-12-25T21:47:40.529Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La reforma de las pensiones que prolonga a 63 años la edad de la jubilación en China dispara la ansiedad de su clase media",
+      "enlace": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
+      "fecha": "Fri, 25 Dec 2026 20:55:20 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Ignacio Ezquiaga: \"En España hay suelos urbanos congelados donde se podrían construir dos millones de viviendas\"",
+      "enlace": "https://www.eldiario.es/economia/ignacio-ezquiaga-espana-hay-suelos-urbanos-congelados-construir-millones-viviendas_128_13739022.html",
+      "fecha": "Fri, 25 Dec 2026 20:55:20 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
@@ -48,18 +60,6 @@
       "titular": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
       "enlace": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
       "fecha": "Wed, 23 Dec 2026 10:42:07 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La AIE avisa de que los efectos del \"nuevo mundo energético\" por la guerra de Irán se notarán más a partir de 2027",
-      "enlace": "https://www.eldiario.es/economia/aie-avisa-efectos-nuevo-mundo-energetico-guerra-iran-notaran-partir-2027_1_13755595.html",
-      "fecha": "Wed, 23 Dec 2026 10:35:39 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
-      "enlace": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
-      "fecha": "Wed, 23 Dec 2026 08:00:05 +0000"
     }
   ]
 }
