@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-26T12:18:45.454Z",
+  "actualizado": "2026-12-26T20:37:14.685Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Fin a las llamadas spam y respuestas en tres minutos: vence el plazo para cumplir con la ley de atención al cliente",
+      "enlace": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
+      "fecha": "Sat, 26 Dec 2026 20:29:36 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "La reforma de las pensiones que prolonga a 63 años la edad de la jubilación en China dispara la ansiedad de su clase media",
@@ -54,12 +60,6 @@
       "titular": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
       "enlace": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
       "fecha": "Wed, 23 Dec 2026 11:28:18 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
-      "enlace": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
-      "fecha": "Wed, 23 Dec 2026 10:42:07 +0000"
     }
   ]
 }
