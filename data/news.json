@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-27T12:33:27.965Z",
+  "actualizado": "2026-12-27T21:13:39.693Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Los gladiadores frente a los pensionistas",
+      "enlace": "https://www.eldiario.es/economia/gladiadores-frente-pensionistas_129_13758256.html",
+      "fecha": "Sun, 27 Dec 2026 20:56:56 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La edad de jubilación llega a los 67 años: las novedades en las pensiones de 2027",
+      "enlace": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
+      "fecha": "Sun, 27 Dec 2026 20:56:48 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
+      "enlace": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html",
+      "fecha": "Sun, 27 Dec 2026 20:56:48 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Fin a las llamadas spam y respuestas en tres minutos: vence el plazo para cumplir con la ley de atención al cliente",
@@ -42,24 +60,6 @@
       "titular": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
       "enlace": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html",
       "fecha": "Wed, 23 Dec 2026 15:56:37 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El Supremo anula el decreto de Trabajo para reactivar el Consejo de Responsabilidad Social de las Empresas",
-      "enlace": "https://www.eldiario.es/economia/supremo-anula-decreto-trabajo-reactivar-consejo-responsabilidad-social-empresas_1_13756760.html",
-      "fecha": "Wed, 23 Dec 2026 15:49:23 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La gasolina cae a mínimos anuales y el precio mayorista de la luz se dispara en diciembre",
-      "enlace": "https://www.eldiario.es/economia/gasolina-cae-minimos-anuales-precio-mayorista-luz-dispara-diciembre_1_13756113.html",
-      "fecha": "Wed, 23 Dec 2026 12:27:31 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "CCOO denuncia a Glovo, Uber Eats y sus flotas ante la Inspección por posibles obstrucciones al derecho de huelga",
-      "enlace": "https://www.eldiario.es/economia/ccoo-denuncia-glovo-uber-eats-flotas-inspeccion-posibles-obstrucciones-derecho-huelga_1_13755822.html",
-      "fecha": "Wed, 23 Dec 2026 11:28:18 +0000"
     }
   ]
 }
