@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-27T21:13:39.693Z",
+  "actualizado": "2026-12-28T15:25:24.679Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "300 trabajadores claman a Konecta y la Agencia Tributaria para no quedarse en la calle en Nochevieja",
+      "enlace": "https://www.eldiario.es/economia/300-trabajadores-claman-konecta-agencia-tributaria-no-quedarse-calle-nochevieja_1_13762055.html",
+      "fecha": "Mon, 28 Dec 2026 13:13:43 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Air Europa cancela sus vuelos entre Madrid y La Habana de este lunes y martes tras el ataque de EEUU",
+      "enlace": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html",
+      "fecha": "Mon, 28 Dec 2026 12:59:45 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El Supremo obliga a Telefónica y Yoigo a enviar las facturas en papel si los clientes no han aceptado recibirlas por email",
+      "enlace": "https://www.eldiario.es/economia/supremo-obliga-telefonica-xfera-enviar-facturas-papel-si-clientes-no-han-aceptado-recibirlas-email_1_13762019.html",
+      "fecha": "Mon, 28 Dec 2026 12:42:24 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+      "enlace": "https://www.eldiario.es/economia/precio-medio-suelo-urbano-aumento-22-7-tercer-trimestre-vivienda_1_13761259.html",
+      "fecha": "Mon, 28 Dec 2026 09:32:32 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Los gladiadores frente a los pensionistas",
@@ -36,30 +60,6 @@
       "titular": "Ignacio Ezquiaga: \"En España hay suelos urbanos congelados donde se podrían construir dos millones de viviendas\"",
       "enlace": "https://www.eldiario.es/economia/ignacio-ezquiaga-espana-hay-suelos-urbanos-congelados-construir-millones-viviendas_128_13739022.html",
       "fecha": "Fri, 25 Dec 2026 20:55:20 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
-      "enlace": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
-      "fecha": "Thu, 24 Dec 2026 08:28:30 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La banca sube su apuesta por el crédito al consumo en plenas compras navideñas y con una ley que limita los intereses",
-      "enlace": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html",
-      "fecha": "Wed, 23 Dec 2026 20:38:43 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "¿Noche de Paz? 2026 concluye con más de 130 conflictos armados y gastos militares récord",
-      "enlace": "https://www.eldiario.es/economia/noche-paz-2026-concluye-130-conflictos-armados-gastos-militares-record_129_13755593.html",
-      "fecha": "Wed, 23 Dec 2026 20:38:42 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
-      "enlace": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html",
-      "fecha": "Wed, 23 Dec 2026 15:56:37 +0000"
     }
   ]
 }
