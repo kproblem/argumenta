@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-28T15:25:24.679Z",
+  "actualizado": "2026-12-29T00:50:23.957Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Cómo va la guerra económica entre Estados Unidos y China",
+      "enlace": "https://www.eldiario.es/economia/guerra-economica-estados-unidos-china_129_13761530.html",
+      "fecha": "Mon, 28 Dec 2026 21:02:09 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "769.000 euros en ayudas y condena por impago: las fotovoltaicas vinculadas al ministrable de Vox que critica la \"invasión\" de la solar",
+      "enlace": "https://www.eldiario.es/economia/769-000-euros-ayudas-condena-impago-fotovoltaicas-vinculadas-ministrable-vox-critica-invasion-solar_1_13754641.html",
+      "fecha": "Mon, 28 Dec 2026 21:02:08 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Ni Meliá, ni Iberia: repliegue histórico de las empresas españolas en Cuba por las presiones de Trump",
+      "enlace": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
+      "fecha": "Mon, 28 Dec 2026 21:02:07 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "300 trabajadores claman a Konecta y la Agencia Tributaria para no quedarse en la calle en Nochevieja",
@@ -42,24 +60,6 @@
       "titular": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
       "enlace": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html",
       "fecha": "Sun, 27 Dec 2026 20:56:48 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Fin a las llamadas spam y respuestas en tres minutos: vence el plazo para cumplir con la ley de atención al cliente",
-      "enlace": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
-      "fecha": "Sat, 26 Dec 2026 20:29:36 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La reforma de las pensiones que prolonga a 63 años la edad de la jubilación en China dispara la ansiedad de su clase media",
-      "enlace": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
-      "fecha": "Fri, 25 Dec 2026 20:55:20 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Ignacio Ezquiaga: \"En España hay suelos urbanos congelados donde se podrían construir dos millones de viviendas\"",
-      "enlace": "https://www.eldiario.es/economia/ignacio-ezquiaga-espana-hay-suelos-urbanos-congelados-construir-millones-viviendas_128_13739022.html",
-      "fecha": "Fri, 25 Dec 2026 20:55:20 +0000"
     }
   ]
 }
