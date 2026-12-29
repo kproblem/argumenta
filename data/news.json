@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-29T14:26:39.432Z",
+  "actualizado": "2026-12-29T22:33:24.610Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Quién está detrás de Vandor, el fondo de 'coliving' al que Barcelona quiere multar por incumplir con la vivienda protegida",
+      "enlace": "https://www.eldiario.es/economia/detras-vandor-fondo-coliving-barcelona-quiere-multar-incumplir-vivienda-protegida_1_13762646.html",
+      "fecha": "Tue, 29 Dec 2026 21:01:28 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Feliz año primo y cúbico",
+      "enlace": "https://www.eldiario.es/economia/feliz-ano-primo-cubico_129_13762267.html",
+      "fecha": "Tue, 29 Dec 2026 21:01:27 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días",
+      "enlace": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
+      "fecha": "Tue, 29 Dec 2026 17:27:06 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Cómo va la guerra económica entre Estados Unidos y China",
@@ -42,24 +60,6 @@
       "titular": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
       "enlace": "https://www.eldiario.es/economia/precio-medio-suelo-urbano-aumento-22-7-tercer-trimestre-vivienda_1_13761259.html",
       "fecha": "Mon, 28 Dec 2026 09:32:32 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Los gladiadores frente a los pensionistas",
-      "enlace": "https://www.eldiario.es/economia/gladiadores-frente-pensionistas_129_13758256.html",
-      "fecha": "Sun, 27 Dec 2026 20:56:56 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La edad de jubilación llega a los 67 años: las novedades en las pensiones de 2027",
-      "enlace": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
-      "fecha": "Sun, 27 Dec 2026 20:56:48 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
-      "enlace": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html",
-      "fecha": "Sun, 27 Dec 2026 20:56:48 +0000"
     }
   ]
 }
