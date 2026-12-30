@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-30T13:34:31.848Z",
+  "actualizado": "2026-12-30T22:38:35.466Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Al Estado le va bien en bolsa: las grandes empresas participadas que cotizan disparan su valor en dos años",
+      "enlace": "https://www.eldiario.es/economia/le-bolsa-grandes-empresas-participadas-cotizan-disparan-anos_1_13766689.html",
+      "fecha": "Wed, 30 Dec 2026 20:53:24 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Las novedades fiscales y en impuestos para 2027: IRPF, IVA de los autónomos, Verifactu y el recargo de las pensiones",
+      "enlace": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html",
+      "fecha": "Wed, 30 Dec 2026 20:53:23 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Renfe extiende los bonos del AVE a 863 nuevas conexiones y baja su precio un 5%",
+      "enlace": "https://www.eldiario.es/economia/renfe-extiende-bonos-ave-863-nuevas-conexiones-baja-precio-5_1_13767120.html",
+      "fecha": "Wed, 30 Dec 2026 16:45:34 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
+      "enlace": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
+      "fecha": "Wed, 30 Dec 2026 14:41:00 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "El gas y la falta de viento suben el precio mayorista de la luz a su máximo en cuatro años",
@@ -36,30 +60,6 @@
       "titular": "Feliz año primo y cúbico",
       "enlace": "https://www.eldiario.es/economia/feliz-ano-primo-cubico_129_13762267.html",
       "fecha": "Tue, 29 Dec 2026 21:01:27 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días",
-      "enlace": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html",
-      "fecha": "Tue, 29 Dec 2026 17:27:06 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Cómo va la guerra económica entre Estados Unidos y China",
-      "enlace": "https://www.eldiario.es/economia/guerra-economica-estados-unidos-china_129_13761530.html",
-      "fecha": "Mon, 28 Dec 2026 21:02:09 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "769.000 euros en ayudas y condena por impago: las fotovoltaicas vinculadas al ministrable de Vox que critica la \"invasión\" de la solar",
-      "enlace": "https://www.eldiario.es/economia/769-000-euros-ayudas-condena-impago-fotovoltaicas-vinculadas-ministrable-vox-critica-invasion-solar_1_13754641.html",
-      "fecha": "Mon, 28 Dec 2026 21:02:08 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Ni Meliá, ni Iberia: repliegue histórico de las empresas españolas en Cuba por las presiones de Trump",
-      "enlace": "https://www.eldiario.es/economia/melia-iberia-repliegue-historico-empresas-espanolas-cuba-presiones-trump_1_13762737.html",
-      "fecha": "Mon, 28 Dec 2026 21:02:07 +0000"
     }
   ]
 }
