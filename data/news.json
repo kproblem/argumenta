@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-30T22:38:35.466Z",
+  "actualizado": "2026-12-31T13:48:18.976Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Doce meses de récords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto año en verde y sube un 13%",
+      "enlace": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
+      "fecha": "Thu, 31 Dec 2026 13:23:51 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+      "enlace": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
+      "fecha": "Thu, 31 Dec 2026 11:22:56 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Al Estado le va bien en bolsa: las grandes empresas participadas que cotizan disparan su valor en dos años",
@@ -48,18 +60,6 @@
       "titular": "La inflación cierra 2026 en el 3,5%, frenada por la caída de los precios de gasolina y diésel",
       "enlace": "https://www.eldiario.es/economia/inflacion-cierra-2027-3-5-frenada-caida-precios-gasolina-diesel_1_13765590.html",
       "fecha": "Wed, 30 Dec 2026 08:00:04 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Quién está detrás de Vandor, el fondo de 'coliving' al que Barcelona quiere multar por incumplir con la vivienda protegida",
-      "enlace": "https://www.eldiario.es/economia/detras-vandor-fondo-coliving-barcelona-quiere-multar-incumplir-vivienda-protegida_1_13762646.html",
-      "fecha": "Tue, 29 Dec 2026 21:01:28 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Feliz año primo y cúbico",
-      "enlace": "https://www.eldiario.es/economia/feliz-ano-primo-cubico_129_13762267.html",
-      "fecha": "Tue, 29 Dec 2026 21:01:27 +0000"
     }
   ]
 }
