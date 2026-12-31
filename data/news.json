@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-31T13:48:18.976Z",
+  "actualizado": "2026-12-31T22:27:23.444Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Así quedan todas las pensiones a partir del 1 de enero de 2027: mínimas, máxima y no contributivas",
+      "enlace": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html",
+      "fecha": "Thu, 31 Dec 2026 18:33:00 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "Sin visos de tregua en el precio de la luz y subidas en gas y ‘telecos’: las tarifas que vienen en 2027",
+      "enlace": "https://www.eldiario.es/economia/visos-tregua-precio-luz-subidas-gas-telecos-tarifas-vienen-2027_1_13751839.html",
+      "fecha": "Thu, 31 Dec 2026 18:32:59 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Doce meses de récords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto año en verde y sube un 13%",
@@ -48,18 +60,6 @@
       "titular": "La vivienda se encarece un 14,5% en noviembre y las compraventas caen un 16,9%",
       "enlace": "https://www.eldiario.es/economia/vivienda-encarece-14-5-noviembre-operaciones-caen-16-9_1_13766268.html",
       "fecha": "Wed, 30 Dec 2026 11:34:44 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-      "enlace": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html",
-      "fecha": "Wed, 30 Dec 2026 11:24:52 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La inflación cierra 2026 en el 3,5%, frenada por la caída de los precios de gasolina y diésel",
-      "enlace": "https://www.eldiario.es/economia/inflacion-cierra-2027-3-5-frenada-caida-precios-gasolina-diesel_1_13765590.html",
-      "fecha": "Wed, 30 Dec 2026 08:00:04 +0000"
     }
   ]
 }
