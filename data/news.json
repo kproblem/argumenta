@@ -1,6 +1,18 @@
 {
-  "actualizado": "2027-01-01T14:24:28.605Z",
+  "actualizado": "2027-01-01T22:30:49.110Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "La IA abandona su espacio de confort: la euforia bursátil cede el paso al riesgo por su factura billonaria",
+      "enlace": "https://www.eldiario.es/economia/ia-abandona-espacio-confort-euforia-bursatil-cede-paso-riesgo-factura-billonaria_129_13762465.html",
+      "fecha": "Fri, 01 Jan 2027 20:54:36 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "España encara 2027 con el reto de liderar las economías avanzadas por cuarto año pese a las dudas por el nuevo Gobierno",
+      "enlace": "https://www.eldiario.es/economia/espana-encara-2027-reto-liderar-economias-avanzadas-cuarto-ano-pese-dudas-nuevo-gobierno_1_13766888.html",
+      "fecha": "Fri, 01 Jan 2027 20:54:34 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Así quedan las cuantías del ingreso mínimo vital en 2027",
@@ -48,18 +60,6 @@
       "titular": "Las novedades fiscales y en impuestos para 2027: IRPF, IVA de los autónomos, Verifactu y el recargo de las pensiones",
       "enlace": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html",
       "fecha": "Wed, 30 Dec 2026 20:53:23 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "Renfe extiende los bonos del AVE a 863 nuevas conexiones y baja su precio un 5%",
-      "enlace": "https://www.eldiario.es/economia/renfe-extiende-bonos-ave-863-nuevas-conexiones-baja-precio-5_1_13767120.html",
-      "fecha": "Wed, 30 Dec 2026 16:45:34 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
-      "enlace": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
-      "fecha": "Wed, 30 Dec 2026 14:41:00 +0000"
     }
   ]
 }
