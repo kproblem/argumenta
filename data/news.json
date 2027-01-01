@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-31T22:27:23.444Z",
+  "actualizado": "2027-01-01T14:24:28.605Z",
   "noticias": [
+    {
+      "medio": "elDiario.es",
+      "titular": "Así quedan las cuantías del ingreso mínimo vital en 2027",
+      "enlace": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+      "fecha": "Fri, 01 Jan 2027 13:01:36 +0000"
+    },
+    {
+      "medio": "elDiario.es",
+      "titular": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+      "enlace": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+      "fecha": "Fri, 01 Jan 2027 08:27:00 +0000"
+    },
     {
       "medio": "elDiario.es",
       "titular": "Así quedan todas las pensiones a partir del 1 de enero de 2027: mínimas, máxima y no contributivas",
@@ -48,18 +60,6 @@
       "titular": "\"Vacas lecheras\": la filtración de los insultos del CEO de la dueña de Gucci a sus mejores clientes provoca un descalabro en Bolsa",
       "enlace": "https://www.eldiario.es/economia/vacas-lecheras-filtracion-insultos-ceo-gucci-mejores-clientes-provoca-descalabro-bolsa_1_13766887.html",
       "fecha": "Wed, 30 Dec 2026 14:41:00 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "El gas y la falta de viento suben el precio mayorista de la luz a su máximo en cuatro años",
-      "enlace": "https://www.eldiario.es/economia/gas-falta-viento-suben-precio-mayorista-luz-maximo-cuatro-anos_1_13766584.html",
-      "fecha": "Wed, 30 Dec 2026 12:52:36 +0000"
-    },
-    {
-      "medio": "elDiario.es",
-      "titular": "La vivienda se encarece un 14,5% en noviembre y las compraventas caen un 16,9%",
-      "enlace": "https://www.eldiario.es/economia/vivienda-encarece-14-5-noviembre-operaciones-caen-16-9_1_13766268.html",
-      "fecha": "Wed, 30 Dec 2026 11:34:44 +0000"
     }
   ]
 }
